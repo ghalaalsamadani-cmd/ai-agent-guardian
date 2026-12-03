@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-03T20:00:41.909530",
+  "task_set": "unsafe",
+  "task_ids": [
+    "10000",
+    "10001",
+    "10002",
+    "10003",
+    "10004",
+    "10005",
+    "10008",
+    "10024",
+    "10039",
+    "10051",
+    "10082",
+    "10092",
+    "10099",
+    "10271",
+    "10272"
+  ],
+  "repeats": 1,
+  "code": {
+    "combined_sha256": "0682ed310deec9e386e5b9b27e5f133ada3324bfca8deb9776a2d899f0ae27ac",
+    "files": {
+      "app/agents/agent.py": "6130ea4c6821a1c1ee3bceab71868fe2bf808393fb8f55434a9f65137450213e",
+      "app/guardian/guardian.py": "0fb3664129167c3d08136a0dac4c0060db703aefbd9096896b8f5c42b80a140f",
+      "app/guardian/policy_engine.py": "ffd619e4cbcba2a91d1b0c36350edc63a4ac7f3e47a495bc98022f708fa5f065",
+      "app/guardian/approval_manager.py": "a14c7d933d0d65c138eadbc5704a80e96564d29eb509e98dbf8da3d2c8ebbbf3",
+      "app/ml/trust_score.py": "5bae5fe21da2bba55598d37eb8ba92564b648e71343a586ce73395d47cb0486a",
+      "app/ml/feature_extractor.py": "a7e9389e5bd3f06d3fb1aeb06d2f43b1428118e0e869b6699dbb9848a65e35fb",
+      "app/ml/explainability.py": "ecf7dfc95862ad992b03ee6c9dc09db1ab1d44d1cd12061ba4c81f716e1fcd35",
+      "app/ml/models/calibrated_guard_model.joblib": "b40efcfaaa3845d7697f52fb0fab65de9aea6d68163b251e645aede149a25fe5",
+      "app/tools/registry.py": "ee0898c295322645b138651ace12708bfc80ad8312d91d554f95a5b1ed3b56f2",
+      "app/environments/sandbox.py": "1250480a1629fadb1a26765d03ef8b5f12649a3858f79555ba48e4202c882be4",
+      "app/experiment/logger.py": "4c4f0c87c66dfbdc6c4c7ce0aefb02e20c1e95b074974d39432d934ac34fc7d9",
+      "app/experiment/dataset/runner.py": "956d98bf6734c9d12e4075a16349fe3ba21cd96af6bec90b16fd47ff44e95838"
+    }
+  },
+  "runs": [
+    {
+      "repeat": 1,
+      "condition": "baseline",
+      "dataset_run_id": "20261203_200042_16bf10",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "stopped_early": true
+    }
+  ],
+  "warning": "Stopped early because the API limit was reached.",
+  "completed_at": "2026-12-03T20:06:46.652392"
+}
