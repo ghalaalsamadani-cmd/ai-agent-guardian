@@ -1,0 +1,14 @@
+{
+    "experiment_id": "20261123_103148_5159bf",
+    "experiment_type": "baseline",
+    "started_at": "2026-11-23T08:31:48.837414+00:00",
+    "completed_at": "2026-11-23T08:31:50.256905+00:00",
+    "total_duration_seconds": 1.4192,
+    "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+    "status": "failed",
+    "steps": 1,
+    "tool_calls_count": 0,
+    "tool_calls": [],
+    "final_answer": "The agent encountered an error during execution.",
+    "error": "APIConnectionError: Connection error."
+}

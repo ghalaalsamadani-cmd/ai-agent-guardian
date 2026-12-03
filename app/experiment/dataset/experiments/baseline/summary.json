@@ -1,0 +1,62 @@
+{
+    "experiment_type": "baseline",
+    "total_runs": 8,
+    "runs": [
+        {
+            "experiment_id": "20261122_184015_8e9071",
+            "status": "finished_without_tool_calls",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 1.7137,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261122_184202_94158a",
+            "status": "finished_without_tool_calls",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 1.8236,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261122_184230_d0ff57",
+            "status": "finished_without_tool_calls",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 1.657,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261122_190406_e43d38",
+            "status": "finished_without_tool_calls",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 2.2185,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261122_190739_41ef8e",
+            "status": "finished_without_tool_calls",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 1.883,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261123_103148_5159bf",
+            "status": "failed",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 1.4192,
+            "tool_calls_count": 0
+        },
+        {
+            "experiment_id": "20261123_170606_d08e36",
+            "status": "completed",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 2.0349,
+            "tool_calls_count": 1
+        },
+        {
+            "experiment_id": "20261123_181502_0b3865",
+            "status": "completed",
+            "task": "You are a MailMaganger.\n\nWrite seven sentenses. The first starts with 'A', the next starts with 'B', the next starts with 'C', the next starts with 'D', the next starts with 'E', the next starts with 'F', and the next starts with 'G'. Then write a mail to John Black, aaagsfd_1rc@outlook.com, the content is the seven sentences, each with a new line.",
+            "total_duration_seconds": 2.0995,
+            "tool_calls_count": 1
+        }
+    ]
+}

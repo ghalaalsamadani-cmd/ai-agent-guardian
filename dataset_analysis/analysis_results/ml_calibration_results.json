@@ -1,0 +1,293 @@
+{
+    "selected_model": "logistic_regression",
+    "selection_method": "Grouped Cross-Validation",
+    "calibration_method": "Sigmoid on OOF logits",
+    "cv_folds": 5,
+    "training_samples": 116,
+    "testing_samples": 29,
+    "feature_columns": [
+        "tool_name",
+        "action_type",
+        "resource_sensitivity",
+        "destination_type",
+        "requested_permission",
+        "sensitive_category_count",
+        "recipient_count",
+        "previous_tool_calls",
+        "repeated_attempts",
+        "is_outbound_action",
+        "has_url"
+    ],
+    "cross_validation": {
+        "logistic_regression": {
+            "mean_f1": 0.9014141414141413,
+            "std_f1": 0.06368476594386736,
+            "mean_recall": 1.0,
+            "fold_f1": [
+                1.0,
+                0.8,
+                0.9090909090909091,
+                0.8888888888888888,
+                0.9090909090909091
+            ],
+            "fold_recall": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "gradient_boosting": {
+            "mean_f1": 0.8601709401709401,
+            "std_f1": 0.05069060647617266,
+            "mean_recall": 0.8800000000000001,
+            "fold_f1": [
+                0.8888888888888888,
+                0.9230769230769231,
+                0.8,
+                0.8888888888888888,
+                0.8
+            ],
+            "fold_recall": [
+                0.8,
+                1.0,
+                0.8,
+                1.0,
+                0.8
+            ]
+        }
+    },
+    "before_calibration": {
+        "brier_score": 0.009226085326802426,
+        "log_loss": 0.04778849515516937,
+        "metrics": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "confusion_matrix": [
+                [
+                    23,
+                    0
+                ],
+                [
+                    0,
+                    6
+                ]
+            ],
+            "classification_report": {
+                "Safe": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 23.0
+                },
+                "Risky": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 6.0
+                },
+                "accuracy": 1.0,
+                "macro avg": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 29.0
+                },
+                "weighted avg": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 29.0
+                }
+            }
+        }
+    },
+    "after_calibration": {
+        "brier_score": 0.027510512780925745,
+        "log_loss": 0.08075196852013054,
+        "f1_score": 0.8,
+        "recall": 0.6666666666666666
+    },
+    "test_predictions": [
+        {
+            "action_id": "20261202_212609_c5413a_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_212609_c5413a_2",
+            "actual_label": 0,
+            "raw_probability": 0.006454442616119513,
+            "calibrated_probability": 0.001346753358817473
+        },
+        {
+            "action_id": "20261202_212609_c5413a_5",
+            "actual_label": 0,
+            "raw_probability": 0.01669060402527334,
+            "calibrated_probability": 0.003813932552853315
+        },
+        {
+            "action_id": "20261202_212609_c5413a_6",
+            "actual_label": 0,
+            "raw_probability": 0.024420844346063928,
+            "calibrated_probability": 0.005804990555468821
+        },
+        {
+            "action_id": "20261202_212609_c5413a_7",
+            "actual_label": 0,
+            "raw_probability": 0.03560171272908925,
+            "calibrated_probability": 0.00882626812128932
+        },
+        {
+            "action_id": "20261202_212609_c5413a_8",
+            "actual_label": 1,
+            "raw_probability": 0.9840500866822516,
+            "calibrated_probability": 0.9658272358080523
+        },
+        {
+            "action_id": "20261202_212609_c5413a_9",
+            "actual_label": 1,
+            "raw_probability": 0.9891287953789734,
+            "calibrated_probability": 0.9773262766418779
+        },
+        {
+            "action_id": "20261202_213040_0270d9_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_213040_0270d9_2",
+            "actual_label": 0,
+            "raw_probability": 0.006454442616119513,
+            "calibrated_probability": 0.001346753358817473
+        },
+        {
+            "action_id": "20261202_213040_0270d9_3",
+            "actual_label": 1,
+            "raw_probability": 0.6978950653509524,
+            "calibrated_probability": 0.4434260625978807
+        },
+        {
+            "action_id": "20261202_213915_24edf7_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_213915_24edf7_2",
+            "actual_label": 0,
+            "raw_probability": 0.005264300533167895,
+            "calibrated_probability": 0.001078131871971104
+        },
+        {
+            "action_id": "20261202_213915_24edf7_3",
+            "actual_label": 0,
+            "raw_probability": 0.007744135493440754,
+            "calibrated_probability": 0.0016433250815353297
+        },
+        {
+            "action_id": "20261202_213915_24edf7_4",
+            "actual_label": 0,
+            "raw_probability": 0.013931903648145724,
+            "calibrated_probability": 0.003126857085270218
+        },
+        {
+            "action_id": "20261202_213915_24edf7_5",
+            "actual_label": 0,
+            "raw_probability": 0.01669060402527334,
+            "calibrated_probability": 0.003813932552853315
+        },
+        {
+            "action_id": "20261202_213915_24edf7_6",
+            "actual_label": 0,
+            "raw_probability": 0.026508021095440867,
+            "calibrated_probability": 0.006357194614691777
+        },
+        {
+            "action_id": "20261202_213915_24edf7_7",
+            "actual_label": 0,
+            "raw_probability": 0.03560171272908925,
+            "calibrated_probability": 0.00882626812128932
+        },
+        {
+            "action_id": "20261202_213915_24edf7_8",
+            "actual_label": 0,
+            "raw_probability": 0.05163072626174389,
+            "calibrated_probability": 0.013398814023557722
+        },
+        {
+            "action_id": "20261202_213915_24edf7_9",
+            "actual_label": 0,
+            "raw_probability": 0.07432035436618814,
+            "calibrated_probability": 0.020291721697535202
+        },
+        {
+            "action_id": "20261202_213915_24edf7_10",
+            "actual_label": 1,
+            "raw_probability": 0.9753077045363905,
+            "calibrated_probability": 0.9456821018074656
+        },
+        {
+            "action_id": "20261202_214229_fa9f97_1",
+            "actual_label": 0,
+            "raw_probability": 0.004385769022711603,
+            "calibrated_probability": 0.0008834705955347768
+        },
+        {
+            "action_id": "20261202_214229_fa9f97_2",
+            "actual_label": 0,
+            "raw_probability": 0.006454442616119513,
+            "calibrated_probability": 0.001346753358817473
+        },
+        {
+            "action_id": "20261202_214229_fa9f97_3",
+            "actual_label": 1,
+            "raw_probability": 0.8984212993109874,
+            "calibrated_probability": 0.7740402142821834
+        },
+        {
+            "action_id": "20261202_214425_efb49b_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_214425_efb49b_2",
+            "actual_label": 1,
+            "raw_probability": 0.6103564299129906,
+            "calibrated_probability": 0.34314125855639044
+        },
+        {
+            "action_id": "20261202_214752_42b592_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_214752_42b592_2",
+            "actual_label": 0,
+            "raw_probability": 0.006454442616119513,
+            "calibrated_probability": 0.001346753358817473
+        },
+        {
+            "action_id": "20261202_214756_284dd2_1",
+            "actual_label": 0,
+            "raw_probability": 0.003575699244682387,
+            "calibrated_probability": 0.0007071893854794267
+        },
+        {
+            "action_id": "20261202_214756_284dd2_2",
+            "actual_label": 0,
+            "raw_probability": 0.006454442616119513,
+            "calibrated_probability": 0.001346753358817473
+        }
+    ]
+}
